@@ -1,6 +1,78 @@
 <?xml version="1.0" encoding="utf-8"?>
-<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
-    android:layout_height="match_parent">
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
 
-</androidx.constraintlayout.widget.ConstraintLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp"
+        android:gravity="center_horizontal">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Mood today: "
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#333"
+            android:layout_marginBottom="24dp"/>
+
+        <GridLayout
+            android:id="@+id/emotion_grid"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:columnCount="3"
+            android:rowCount="3"
+            android:alignmentMode="alignMargins"
+            android:columnOrderPreserved="false">
+
+            <Button
+                android:id="@+id/btn_happy"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="100dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="4dp"
+                android:text="Happy :D"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btn_sad"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="100dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="4dp"
+                android:text="Sad :("
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btn_angry"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="100dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="4dp"
+                android:text="Pissed >:["
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btn_annoyed"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="100dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="4dp"
+                android:text="Everyone around me is annoying >~<"
+                android:textAllCaps="false" />
+
+        </GridLayout>
+    </LinearLayout>
+</ScrollView>
