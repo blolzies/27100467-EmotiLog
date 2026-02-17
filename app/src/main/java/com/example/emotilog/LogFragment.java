@@ -9,6 +9,7 @@ import android.widget.Toast;
 import androidx.fragment.app.Fragment;
 import androidx.lifecycle.ViewModelProvider;
 
+//primary user interface for logging emotions
 public class LogFragment extends Fragment {
     private EmotionViewModel viewModel;
     @Override
@@ -20,6 +21,9 @@ public class LogFragment extends Fragment {
         view.findViewById(R.id.btn_sad).setOnClickListener(v -> logEmotion("Sad"));
         view.findViewById(R.id.btn_angry).setOnClickListener(v -> logEmotion("Angry"));
         view.findViewById(R.id.btn_annoyed).setOnClickListener(v -> logEmotion("Annoyed"));
+        view.findViewById(R.id.btn_stressed).setOnClickListener(v -> logEmotion("Stressed"));
+        view.findViewById(R.id.btn_hungry).setOnClickListener(v -> logEmotion("Hungry wink wink"));
+
 
         return view;
     }

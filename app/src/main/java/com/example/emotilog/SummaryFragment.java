@@ -12,6 +12,7 @@ import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Map;
 
+//Purpose: Calculates and displays emotion frequencies. Uses a HashMap for O(n) efficiency when counting logs.
 public class SummaryFragment extends Fragment {
     private EmotionViewModel viewModel;
     private ArrayList<String> summaryList = new ArrayList<>();

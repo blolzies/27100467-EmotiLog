@@ -73,6 +73,30 @@
                 android:text="Everyone around me is annoying >~<"
                 android:textAllCaps="false" />
 
+            <Button
+                android:id="@+id/btn_stressed"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="100dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="4dp"
+                android:text="Stressed out......"
+                android:textAllCaps="false" />
+
+            <Button
+                android:id="@+id/btn_hungry"
+                style="@style/Widget.MaterialComponents.Button.TextButton"
+                android:layout_width="100dp"
+                android:layout_height="120dp"
+                android:layout_margin="8dp"
+                android:backgroundTint="@android:color/white"
+                android:elevation="4dp"
+                android:text="Hungry for dat Tihramisu c3"
+                android:textAllCaps="false" />
+
+
+
         </GridLayout>
     </LinearLayout>
 </ScrollView>

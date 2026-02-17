@@ -1,5 +1,5 @@
 package com.example.emotilog;
-
+//list of all recorded emotion events and connects to emtionviewmodel
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;

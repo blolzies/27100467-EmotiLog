@@ -5,6 +5,7 @@ import androidx.lifecycle.MutableLiveData;
 import androidx.lifecycle.ViewModel;
 import java.util.ArrayList;
 
+// acts as a data bridge between fragments
 public class EmotionViewModel extends ViewModel {
     private final MutableLiveData<ArrayList<EmotionEvent>> events = new MutableLiveData<>(new ArrayList<>());
 
